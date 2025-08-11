@@ -1,0 +1,72 @@
+.a1{
+  width: 1283px;
+  height: 39px;
+  padding: 20px 20px;
+  display: flex;
+  gap: 124px;
+  justify-content: center;
+}
+.a2{
+  width: 78px;
+  height: 39px;
+  font-size: 32px;
+  
+}
+.a3{
+  width: 109px;
+  height: 39px;
+  font-size: 32px;
+
+}
+.a4{
+  width: 301px;
+  height: 77px;
+  font-size: 64px;
+  
+
+}
+.b1{
+  width: 558px;
+  height: 452px;
+  display: flex;
+  background-color: rgb(255, 0, 0);
+  justify-content: flex-start;
+  align-items: center;
+  color: white;
+}
+.b2{
+  width: 125px;
+  height: 77px;
+  font-size: 64px;
+  text-align: center;
+  padding-top: 187px;
+  padding-bottom: 188px;
+  padding-left: 191px;
+  padding-right: 242px;
+  box-sizing: border-box;
+
+}
+.c1{
+  display: flex;
+  justify-content: space-around;
+}
+.d1{
+  width: 1283px;
+  height: 39px;
+  padding: 20px 20px;
+  display: flex;
+  gap: 124px;
+  justify-content: center;
+}
+.d2{
+  width: 78px;
+  height: 39px;
+  font-size: 32px;
+  
+}
+.d3{
+  width: 96px;  
+  height: 39px;
+  font-size: 32px;
+
+}
